@@ -1,0 +1,3 @@
+split,n_stores,pearson_raw,spearman_raw,expected_pearson_if_stable,mean_first,mean_second,tau_first,tau_second,median_se_first,median_se_second,pearson_first_vs_full,pearson_second_vs_full,split_label,mean_odd,mean_even,tau_odd,tau_even,median_se_odd,median_se_even,pearson_odd_vs_full,pearson_even_vs_full
+time,85,0.2502,0.364,0.858,-3.301,-2.5869,0.2833,0.2956,0.0653,0.1598,0.5559,0.8692,time (first vs. second half),,,,,,,,
+same,86,0.974,0.9723,0.7762,,,,,,,,,same period (odd vs. even weeks),-2.7724,-2.8072,0.2032,0.2515,0.1181,0.1163,0.9928,0.994

@@ -1,0 +1,21 @@
+split,direction,strategy,predicted_gain_pct,holdout_gain_pct,holdout_gain_weekly,holdout_gain_pct_raw_eval
+time,"set on first, judged on second",Official price tiers,0.1075,-0.0039,-14.8828,0.0008
+time,"set on first, judged on second",Price zones,0.3339,-0.0207,-79.6674,-0.0019
+time,"set on first, judged on second",Two elasticity groups,0.3504,-0.0305,-117.6457,-0.0044
+time,"set on first, judged on second",Elasticity quartiles,0.5067,-0.0355,-136.7024,0.0026
+time,"set on first, judged on second",Store-level,0.6401,-0.0065,-24.8677,0.0433
+time,"set on second, judged on first",Official price tiers,0.0193,0.0338,168.6407,0.0374
+time,"set on second, judged on first",Price zones,0.0894,0.0277,138.3882,0.0351
+time,"set on second, judged on first",Two elasticity groups,0.1569,-0.0114,-56.658,-0.0013
+time,"set on second, judged on first",Elasticity quartiles,0.2224,0.0391,195.3429,0.0595
+time,"set on second, judged on first",Store-level,0.3262,-0.0805,-401.9524,-0.0578
+same,"set on odd, judged on even",Official price tiers,0.0213,0.0236,110.3065,0.03
+same,"set on odd, judged on even",Price zones,0.0618,0.0777,362.8199,0.1029
+same,"set on odd, judged on even",Two elasticity groups,0.1058,0.1381,644.8076,0.1897
+same,"set on odd, judged on even",Elasticity quartiles,0.1536,0.2001,933.9154,0.2702
+same,"set on odd, judged on even",Store-level,0.2039,0.2636,1230.6395,0.3431
+same,"set on even, judged on odd",Official price tiers,0.0239,0.0211,97.3693,0.0314
+same,"set on even, judged on odd",Price zones,0.0823,0.0574,265.0011,0.0967
+same,"set on even, judged on odd",Two elasticity groups,0.146,0.097,447.9223,0.1746
+same,"set on even, judged on odd",Elasticity quartiles,0.2098,0.1426,658.3408,0.2513
+same,"set on even, judged on odd",Store-level,0.2774,0.1898,876.3407,0.3096
